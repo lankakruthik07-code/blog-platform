@@ -28,30 +28,30 @@ function Register() {
   };
 
   return (
-    <div>
-      <h2>Register</h2>
+    <div className="auth-page">
+      <div className="auth-card">
+        <span className="badge">Create Account</span>
+        <h1>Join NovaBlog</h1>
+        <p>Create your account and start publishing blogs.</p>
 
-      <form onSubmit={handleSubmit}>
-        <input name="username" placeholder="Username" onChange={handleChange} />
-        <br />
+        <form onSubmit={handleSubmit}>
+          <input name="username" placeholder="Username" onChange={handleChange} />
+          <input name="email" placeholder="Email" onChange={handleChange} />
 
-        <input name="email" placeholder="Email" onChange={handleChange} />
-        <br />
+          <input
+            name="password"
+            type="password"
+            placeholder="Password"
+            onChange={handleChange}
+          />
 
-        <input
-          name="password"
-          type="password"
-          placeholder="Password"
-          onChange={handleChange}
-        />
-        <br />
+          <button type="submit">Register</button>
+        </form>
 
-        <button type="submit">Register</button>
-      </form>
-
-      <p>
-        Already have an account? <Link to="/login">Login</Link>
-      </p>
+        <p>
+          Already have an account? <Link to="/login">Login</Link>
+        </p>
+      </div>
     </div>
   );
 }
